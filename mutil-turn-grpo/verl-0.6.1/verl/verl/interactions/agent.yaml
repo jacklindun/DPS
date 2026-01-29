@@ -1,0 +1,2 @@
+- name: gsm8k_agent
+  _target_: verl.interactions.ihr_agent_loop.IhrAgentLoop
